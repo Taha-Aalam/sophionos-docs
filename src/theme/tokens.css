@@ -1,0 +1,99 @@
+/* =====================================================================
+   SophionOS design tokens — single source for the docs site.
+
+   These values mirror the SophionOS landing page (sophionos.com).
+   Copied from: Taha-Aalam/SophionOS-Landing-Page, src/app/globals.css
+   (:root brand tokens, the @theme inline mapping, and the button/hover
+   values used in the nav CTA and hero).
+
+   A future landing theme change is synced by updating THIS FILE ONLY.
+   Do not add a new palette here. If the landing page changes a colour,
+   font, spacing step or radius, change the matching token below and the
+   whole docs site follows.
+
+   Landing reference values at the time of the copy:
+     field #0e0e10 · elevated #15151a · surface #1c1c22 · surface-2 #24242c
+     ink #f4f4f6 · ink-soft #c5c5cf · mute #8a8a96 · faint #8f8f9b
+     accent (coral) #ee6c4d · lime #caff3f (used sparingly) · ok #98c1d9
+     radius 10px · maxw 1080px · Inter + JetBrains Mono
+   ===================================================================== */
+
+:root {
+  /* Dark-only, same as the landing page. Keep UA surfaces dark too. */
+  color-scheme: dark;
+
+  /* Field, surfaces and lines */
+  --bg: #0e0e10;
+  --bg-elevated: #15151a;
+  --surface: #1c1c22;
+  --surface-2: #24242c;
+  --line: #2a2a33;
+  --line-strong: #3a3a45;
+  /* Form-control boundary: >=3:1 on bg, surface, surface-2. */
+  --line-input: #70707d;
+
+  /* Text */
+  --ink: #f4f4f6;
+  --ink-soft: #c5c5cf;
+  --mute: #8a8a96;
+  --faint: #8f8f9b;
+
+  /* Accents */
+  --accent: #ee6c4d;
+  --accent-dim: #2a2a33;
+  --accent-wash: rgba(238, 108, 77, 0.14);
+  --accent-glow: rgba(238, 108, 77, 0.22);
+  /* Ink used on top of coral surfaces and the coral hover target. */
+  --accent-ink: #101014;
+  --accent-hover: #3d5a80;
+  --accent-hover-ink: #e0fbfc;
+  --ok: #98c1d9;
+  --zero-green: #caff3f;
+  --danger: #f87171;
+
+  /* Shape and layout */
+  --radius: 10px;
+  --radius-sm: 6px;
+  --maxw: 1080px;
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --shadow-tint: 238, 108, 77;
+
+  /* Docs layout rhythm (derived from the landing spacing scale) */
+  --header-h: 3.5rem;
+  --sidebar-w: 16.5rem;
+  --toc-w: 14rem;
+  --content-w: 49rem;
+
+  /* Fonts (next/font variables, same families as the landing page) */
+  --font-sans-stack: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-mono-stack: var(--font-mono), ui-monospace, "SFMono-Regular", Menlo,
+    Monaco, Consolas, monospace;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-input: var(--line-input);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-mute: var(--mute);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-dim: var(--accent-dim);
+  --color-accent-wash: var(--accent-wash);
+  --color-ok: var(--ok);
+  --color-zero-green: var(--zero-green);
+  --color-danger: var(--danger);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --radius-card: var(--radius);
+  --radius-sm: var(--radius-sm);
+  --font-sans: var(--font-sans-stack);
+  --font-mono: var(--font-mono-stack);
+  --font-display: var(--font-sans-stack);
+}
