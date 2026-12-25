@@ -3,7 +3,6 @@ import { ALL_ROUTES, type RouteSlug } from "./site";
 import { getPageContent } from "./content";
 import { ACCESS_META, getMcpDoc } from "./mcp";
 import { htmlToText, markdownToText } from "./text";
-import { toolPurpose } from "./tools";
 
 export type SearchSection = {
   id: string;
